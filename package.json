@@ -1,0 +1,20 @@
+{
+  "name": "idealista-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Idealista Scraper: Get Idealista listings for Spain and Italy: price, size, rooms, photos, coordinates, description, and agency. No login needed. Export to JSON, CSV, or Excel.",
+  "main": "example.js",
+  "scripts": {
+    "start": "node example.js"
+  },
+  "keywords": [
+    "scraper",
+    "web-scraping",
+    "scrapely",
+    "idealista"
+  ],
+  "dependencies": {
+    "scrapely-client": "^2.25.15"
+  },
+  "license": "MIT"
+}

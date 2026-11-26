@@ -1,0 +1,16 @@
+{
+  "location": "Segovia",
+  "maxItems": 10,
+  "operation": "sale",
+  "propertyType": "homes",
+  "country": "es",
+  "sortBy": "mostRecent",
+  "minPrice": 0,
+  "maxPrice": 0,
+  "proxyConfiguration": {
+    "useScrapelyProxy": true,
+    "scrapelyProxyGroups": [
+      "RESIDENTIAL"
+    ]
+  }
+}
